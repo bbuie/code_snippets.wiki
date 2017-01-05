@@ -1,4 +1,9 @@
 ###Trouble Shooting
+1. If you see `Couldn't connect to Docker daemon`
+    1. Try `docker-machine start default`
+    1. Run `eval "$(docker-machine env default)`
+1. If you see `Cannot start service [your_service]: driver failed programming external connectivity on endpoint [your_container]` or `Bind for 0.0.0.0:8000 failed`
+    1. Make sure you run `docker-compose down` on all other containers that could still be open
 1. To update your `node_modules` and/or `bower_components` folder in docker
     1. Run `docker-compose up --build`
         - This will only work if the bower.json or package.json has changed. Docker will see the change and update the packages
@@ -20,6 +25,6 @@
             1. See instructions to delete volume for node_modules, just change the [volume name]
         1. Run `docker-compose up --build`
 1. To see what is inside a running container
-    - run `docker exec -it [container_name] bash` (e.g.  `docker exec -it ffm_node bash`)
+    - run `docker exec -it [container_name] bash` (e.g.  `docker exec -it yourrepo_node bash`)
 1. To see what is inside a built docker image
-    - run `docker run -t -i [image_name] bash` (e.g.  `docker run -t -i ffm_node bash`)
+    - run `docker run -t -i [image_name] bash` (e.g.  `docker run -t -i yourrepo_node bash`)
