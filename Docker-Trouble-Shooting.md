@@ -10,6 +10,16 @@
 
 ### Trouble Shooting
 
+#### If you see `SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed`
+
+1. Run `docker-machine restart`
+2. Then `docker-machine env`
+   - You should see something like the following: 
+   `Error checking TLS connection: Error checking and/or regenerating the certs: There was an error validating certificates for host "192.168.99.100:2376": x509: certificate has expired or is not yet valid
+You can attempt to regenerate them using 'docker-machine regenerate-certs [name]'.`
+3. Run `docker-machine regenerate-certs` and confirm Y to regenerate SSL certificates.
+5. Run `docker-machine env` to confirm everything looks good.
+
 #### If you see `Couldn't connect to Docker daemon`
 
 1. Try `docker-machine start default`
