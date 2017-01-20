@@ -1,3 +1,7 @@
+###Best practices
+- Run `docker-compose down` when you're done working on a project.
+- Always stop containers if you can before your computer goes to sleep (e.g. hit `CTRL C` on terminal running container)
+
 ###Things you'll need
 - **Container name:** called containter_name below
     - See docker-compose.yml file. This can be specified there via `containter_name: zzzz` in a service
