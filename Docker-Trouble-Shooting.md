@@ -3,6 +3,7 @@
 - Always stop containers if you can before your computer goes to sleep (e.g. hit `CTRL C` on terminal running container)
 
 ###Things you'll need
+- These instructions are for Docker Toolbox, not Docker. 
 - **Container name:** called containter_name below
     - See docker-compose.yml file. This can be specified there via `containter_name: zzzz` in a service
 - **Volume name:** called volume_name below
@@ -24,6 +25,10 @@ You can attempt to regenerate them using 'docker-machine regenerate-certs [name]
 
 1. Try `docker-machine start default`
 1. Run `eval "$(docker-machine env default)`
+
+#### If you see `Temporary failure resolving 'archive.ubuntu.com'`
+
+1. Run `docker-machine restart`
 
 #### If you see `Cannot start service [your_service]: driver failed programming external connectivity on endpoint [container_name]` or `Bind for 0.0.0.0:8000 failed`
 
