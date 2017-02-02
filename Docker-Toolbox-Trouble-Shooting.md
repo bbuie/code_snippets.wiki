@@ -24,7 +24,7 @@ You can attempt to regenerate them using 'docker-machine regenerate-certs [name]
 #### If you see `Couldn't connect to Docker daemon`
 
 1. Try `docker-machine start default`
-1. Run `eval "$(docker-machine env default)`
+1. Run `eval "$(docker-machine env default)"`
 
 #### If you see `Temporary failure resolving 'archive.ubuntu.com'`
 
