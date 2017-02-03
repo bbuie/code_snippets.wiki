@@ -2,6 +2,7 @@
 
 1. Don't confuse
  - Always think through what future developers will think when seeing your code
+ - Simple code always wins. If it is too confusing, you may have to simplify. 
 
 1. Self documenting code
  - In a perfect world, every line of code should be understandable even without seeing much of its context
