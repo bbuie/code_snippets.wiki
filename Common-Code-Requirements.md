@@ -1,0 +1,18 @@
+#General
+
+1. Don't confuse
+ - Always think through what future developers will think when seeing your code
+
+1. Self documenting code
+ - In a perfect world, every line of code should be understandable even without seeing much of its context
+   - This isn't always possible, but to the extent we can, we do
+ - Variables names should represent what they are (e.g. recommend `var permissionsCommaSeparated = 'string'` not `var p = 'string`
+ - Boolean variables should be named as questions (e.g. recommend `var loadingSomething = true` no `var spinner = true`
+
+#JavaScript
+
+#Angular
+
+#Node.js
+
+#PHP
