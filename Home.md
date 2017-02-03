@@ -1,3 +1,5 @@
-I'll use this to store notes about different code related things:
+Welcome to the code snipets repository. 
+
+[Review some trobleshooting tips for docker](https://github.com/bbuie/code_snipits/wiki/Docker-Toolbox-Trouble-Shooting)
 
 
