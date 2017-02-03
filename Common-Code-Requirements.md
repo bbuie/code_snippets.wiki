@@ -1,3 +1,11 @@
+#Table of contents
+
+1. [General](#general)
+1. [JavaScript](#javascript)
+1. [Angular](#angular)
+1. [Node.js](#nodejs)
+1. [PHP](#php)
+
 #General
 
 1. Don't confuse
