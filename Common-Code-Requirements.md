@@ -1,12 +1,12 @@
 #Table of contents
 
-1. [General](#1_general)
+1. [General](#general)
 1. [JavaScript](#javascript)
 1. [Angular](#angular)
 1. [Node.js](#nodejs)
 1. [PHP](#php)
 
-#1. General
+#General
 
 1. Don't confuse
  1. Always think through what future developers will think when seeing your code
