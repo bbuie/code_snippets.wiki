@@ -28,6 +28,11 @@
 
 #JavaScript
 
+1. Use `forEach` over `for` to loop through arrays of items (e.g. `arr.forEach(eachItem)`)
+ 1. Although forEach is less efficient, it is more readable and satisfactory for most use cases
+ 1. If you absolutely must use for(...){}, make sure to assign the iterated variables first thing withing the for enclosure
+  1. For example, `for(...){var item = items[i];)`
+
 #Angular
 
 #Node.js
