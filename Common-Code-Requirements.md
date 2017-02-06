@@ -17,7 +17,9 @@
  1. In a perfect world, every line of code should be understandable even without seeing much of its context
    1. This isn't always possible, but to the extent we can, we do
  1. Variables/properties/function argument names should represent what they are (e.g. recommend `var permissionsCommaSeparated = 'string'` not `var p = 'string`
- 1. Boolean variables/proerties/function argument should be named as questions (e.g. recommend `var loadingSomething = true` no `var spinner = true`
+ 1. Boolean variables/proerties/function argument should be named as questions (e.g. recommend `var loadingSomething = true` not `var spinner = true`
+ 1. Function names should describe what they do. (e.g. recommend `function getSomethingSpecific(){}` not `function s(){}`)
+  1. Avoid anonymous functions whenever possible. 
 
 1. Don't leave commented code
  - The only reason to leave commented code is if you're only commenting it temporarily
