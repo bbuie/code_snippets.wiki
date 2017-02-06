@@ -6,18 +6,18 @@
 1. [Node.js](#nodejs)
 1. [PHP](#php)
 
-#General
+#1. General
 
 1. Don't confuse
- - Always think through what future developers will think when seeing your code
- - Simple code always wins. If it is too confusing, you may have to simplify. 
+ 1. Always think through what future developers will think when seeing your code
+ 1. Simple code always wins. If it is too confusing, you may have to simplify. 
 
 1. Self documenting code
- - The general rule is that your code should be human readable. It should read like a book, but a book of code. 
- - In a perfect world, every line of code should be understandable even without seeing much of its context
-   - This isn't always possible, but to the extent we can, we do
- - Variables/properties/function argument names should represent what they are (e.g. recommend `var permissionsCommaSeparated = 'string'` not `var p = 'string`
- - Boolean variables/proerties/function argument should be named as questions (e.g. recommend `var loadingSomething = true` no `var spinner = true`
+ 1. The general rule is that your code should be human readable. It should read like a book, but a book of code. 
+ 1. In a perfect world, every line of code should be understandable even without seeing much of its context
+   1. This isn't always possible, but to the extent we can, we do
+ 1. Variables/properties/function argument names should represent what they are (e.g. recommend `var permissionsCommaSeparated = 'string'` not `var p = 'string`
+ 1. Boolean variables/proerties/function argument should be named as questions (e.g. recommend `var loadingSomething = true` no `var spinner = true`
 
 1. Don't leave commented code
  - The only reason to leave commented code is if you're only commenting it temporarily
