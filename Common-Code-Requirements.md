@@ -28,6 +28,17 @@
 1. Comments in code
  - If you leave a to do comment or other explanation comment in your code, please also leave an issue number
 
+1. Code should be readable
+  1. First comes first
+    1. All exports or anything returned by a function should be visible within the first 2 lines of a file
+    1. If something is run immediately when a file is loaded, it needs to be close to the top
+    1. All variable declarations should be declared as close to where they are used first as possible
+      1. The one caveat to this is if a variable is only used in one place in the file, then it is ok to declare it as close to where it is used as possible. 
+    1. All global variables or exported variables should be visible within the first 20 lines of a file.
+  1. Functions should be defined after they are called
+    1. The first functions in a file should be the ones that call other functions
+    1. In other words, if you read a whole file from top to bottom, you should never wonder, "what function is dependent on this function?" because if you read that a function is called on line 10, you'll always know that the function definition is declared on line > 10. 
+
 #JavaScript
 
 1. Use `forEach` over `for` to loop through arrays of items (e.g. `arr.forEach(eachItem)`)
