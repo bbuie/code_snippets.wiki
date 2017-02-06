@@ -35,7 +35,16 @@
  1. If you absolutely must use for(...){}, make sure to assign the iterated variables first thing withing the for enclosure
   1. For example, `for(...){var item = items[i];)`
 
+
 #Angular
+1. Code organization
+  1. Contollers/Directives need to have a setup/init function where all controller variables and any functions that are run immediately are declared. 
+    ```
+    function setup(){
+      vm.someArray = [];
+      getSomeData();
+    }
+    ```
 
 #Node.js
 
