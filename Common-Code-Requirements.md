@@ -1,6 +1,6 @@
 #Table of contents
 
-1. [General](#1general)
+1. [General](#1_general)
 1. [JavaScript](#javascript)
 1. [Angular](#angular)
 1. [Node.js](#nodejs)
