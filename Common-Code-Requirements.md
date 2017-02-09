@@ -73,6 +73,8 @@
 
 #API Design
 1. Routes should be readable
-  1. Recommend for GET method `'/api/something' to getSomething()` not `'/api/something/getSomething' to getSomething()`
-    1. Avoid camelCase for urls because web addresses are case insensitive
-    1. If you must use multiple words in a route, think about separating them by a `/` or a `-`
+  1. Don't put the method name in the url
+    1. Recommend for GET method `'/api/something' to getSomething()` not `'/api/something/getSomething' to getSomething()`
+  1. Avoid camelCase
+      1. Web addresses are case insensitive so camel case may be readable in code, but it is confusing in the wild
+      1. If you must use multiple words in a route, think about separating them by a `/` or a `-`
