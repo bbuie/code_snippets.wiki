@@ -16,10 +16,15 @@
  1. The general rule is that your code should be human readable. It should read like a book, but a book of code. 
  1. In a perfect world, every line of code should be understandable even without seeing much of its context
    1. This isn't always possible, but to the extent we can, we do
- 1. Variables/properties/function argument names should represent what they are (e.g. recommend `var permissionsCommaSeparated = 'string'` not `var p = 'string`
- 1. Boolean variables/proerties/function argument should be named as questions (e.g. recommend `var loadingSomething = true` not `var spinner = true`
- 1. Function names should describe what they do. (e.g. recommend `function getSomethingSpecific(){}` not `function s(){}`)
+ 1. Variables/properties/function argument names should represent what they are
+   1. Recommend `var permissionsCommaSeparated = 'string'` not `var p = 'string`
+ 1. Boolean variables/proerties/function argument should be named as questions
+   1. Recommend `var loadingSomething = true` not `var spinner = true`
+ 1. Function names should describe what they do.
+   1. Recommend `function getSomethingSpecific(){}` not `function s(){}`
    1. Avoid anonymous functions whenever possible. 
+ 1. Complex associative arrays need to be given a less complex name 
+   1. Recommend `var someObject = someArray[someOtherArray[index]]; someObject.push;` not `someArray[someOtherArray[index]].push()`
 
 1. Don't leave commented code
  - The only reason to leave commented code is if you're only commenting it temporarily
@@ -41,12 +46,14 @@
 
 #JavaScript
 
-1. Use `forEach` over `for` to loop through arrays of items (e.g. `arr.forEach(eachItem)`)
+1. Use `forEach` over `for` to loop through arrays of items
+ 1. Recommend `arr.forEach(eachItem)` not `for(i; i<arr.length;i++){}`
  1. Although forEach is less efficient, it is more readable and satisfactory for most use cases
  1. If you absolutely must use for(...){}, make sure to assign the iterated variables first thing withing the for enclosure
-  1. For example, `for(...){var item = items[i];)`
+  1. Recommend `for(...){var item = items[i]; item.push(newItem))` not `for(...){items[i].push(newItem))`
 1. Avoid pyramid code
-  1. Don't use anonymous functions in callbacks (e.g. recommend `Something.find(...).exec(findSomethingCallback)` not `Something.find(...).exec(function(){})`)
+  1. Don't use anonymous functions in callbacks
+    1. Recommend `Something.find(...).exec(findSomethingCallback)` not `Something.find(...).exec(function(){})`)
 
 
 #Angular
