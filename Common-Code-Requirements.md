@@ -5,6 +5,7 @@
 1. [Angular](#angular)
 1. [Node.js](#nodejs)
 1. [PHP](#php)
+1. [API Design](#api-design)
 
 #General
 
@@ -42,7 +43,7 @@
     1. All global variables or exported variables should be visible within the first 20 lines of a file.
   1. Functions should be defined after they are called
     1. The first functions in a file should be the ones that call other functions
-    1. In other words, if you read a whole file from top to bottom, you should never wonder, "what function is dependent on this function?" because if you read that a function is called on line 10, you'll always know that the function definition is declared on line > 10. 
+    1. In other words, if you read a whole file from top to bottom, you should never wonder, "what function is dependent on this function?" because if you read that a function is called on line 10, you'll always know that the function definition is declared on line > 10.
 
 #JavaScript
 
@@ -69,3 +70,9 @@
 #Node.js
 
 #PHP
+
+#API Design
+1. Routes should be readable
+  1. Recommend for GET method `'/api/something' to getSomething()` not `'/api/something/getSomething' to getSomething()`
+    1. Avoid camelCase for urls because web addresses are case insensitive
+    1. If you must use multiple words in a route, think about separating them by a `/` or a `-`
