@@ -45,6 +45,8 @@
  1. Although forEach is less efficient, it is more readable and satisfactory for most use cases
  1. If you absolutely must use for(...){}, make sure to assign the iterated variables first thing withing the for enclosure
   1. For example, `for(...){var item = items[i];)`
+1. Avoid pyramid code
+  1. Don't use anonymous functions in callbacks (e.g. recommend `Something.find(...).exec(findSomethingCallback)` not `Something.find(...).exec(function(){})`)
 
 
 #Angular
