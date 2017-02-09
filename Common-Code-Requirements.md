@@ -44,6 +44,15 @@
   1. Functions should be defined after they are called
     1. The first functions in a file should be the ones that call other functions
     1. In other words, if you read a whole file from top to bottom, you should never wonder, "what function is dependent on this function?" because if you read that a function is called on line 10, you'll always know that the function definition is declared on line > 10.
+  1. Correct indentation should be used
+    1. Anything that has a an opening and closing (html tags, functions, etc.) should have all contents indented
+    1. Indentation method should match throughout entire file
+      1. It doesn't matter if the file uses 2 spaces, 4 spaces, or tabs for indentation. The important thing is that it matches. 
+      1. Most indentation issues happen because of text editor settings
+        1. If using sublime text editor you may want to make sure the default setting `"translate_tabs_to_spaces": false,` isn't overriden.
+  1. Long lines should be broken up by line breaks
+    1. The longer a line gets the harder it is to read quickly and understand
+    1. Lines with a lot of logic are more likely to cause merge conflicts
 
 #JavaScript
 
