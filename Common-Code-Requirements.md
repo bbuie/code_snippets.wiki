@@ -53,6 +53,9 @@
   1. Long lines should be broken up by line breaks
     1. The longer a line gets the harder it is to read quickly and understand
     1. Lines with a lot of logic are more likely to cause merge conflicts
+1. Avoid merge conflicts
+  1. Touch as few lines of code in a file as possible
+    1. The more lines you touch, the more likely another developer has touched the same line. 
 
 #JavaScript
 
