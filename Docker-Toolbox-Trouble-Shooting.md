@@ -26,7 +26,7 @@ You can attempt to regenerate them using 'docker-machine regenerate-certs [name]
 1. Try `docker-machine start default`
 1. Run `eval "$(docker-machine env default)"`
 
-#### If you see `Temporary failure resolving 'archive.ubuntu.com'`
+#### If you see `Temporary failure resolving 'archive.ubuntu.com'` or any other network error
 
 1. Run `docker-machine restart`
 
