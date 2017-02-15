@@ -33,6 +33,7 @@ You can attempt to regenerate them using 'docker-machine regenerate-certs [name]
 #### If you see `Cannot start service [your_service]: driver failed programming external connectivity on endpoint [container_name]` or `Bind for 0.0.0.0:8000 failed`
 
 1. Make sure you run `docker-compose down` on all other containers that could still be open
+
 #### To update your `node_modules` and/or `bower_components` folder in docker
 1. Run `docker-compose up --build`
     - This will only work if the bower.json or package.json has changed. Docker will see the change and update the packages
