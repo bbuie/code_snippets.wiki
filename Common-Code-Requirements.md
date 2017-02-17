@@ -1,6 +1,7 @@
 #Table of contents
 
 1. [General](#general)
+1. [Git](#git)
 1. [JavaScript](#javascript)
 1. [Angular](#angular)
 1. [Node.js](#nodejs)
@@ -57,6 +58,16 @@
 1. Avoid merge conflicts
   1. Touch as few lines of code in a file as possible
     1. The more lines you touch, the more likely another developer has touched the same line. 
+
+#Git
+
+1. Branching
+  1. Every branch name should include an issue id
+    1. There is no reason to create a pull request without documentation behind why that pull request is needed. 
+  1. Issues should only have one branch
+    1. The code to resolve an issue should be all part of one branch
+    1. This will make it easier to handle, trace, and merge in the future
+    1. This will also prevent changes from being lost from development to staging and production
 
 #JavaScript
 
