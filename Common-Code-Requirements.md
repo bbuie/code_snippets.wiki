@@ -4,6 +4,7 @@
 1. [Git](#git)
 1. [JavaScript](#javascript)
 1. [Angular](#angular)
+1. [User Experience](#user-experience)
 1. [Node.js](#nodejs)
 1. [PHP](#php)
 1. [API Design](#api-design)
@@ -97,6 +98,23 @@
 1. Elements with lots of attributes need line breaks
   1. Some elements in angular become hard to read because of multiple attributes (e.g. `ng=*` or others).
   1. Recommend breaking long elements up with line breaks between every attribute
+
+#User Experience
+
+1. User driven design
+  1. Buttons
+    1. Button Feedback  
+      1. A user should never have to wonder if their action was received
+      1. If a user clicks a button for an asyncronous action, the user should be shown a spinner or loader immediately
+    1. Prevent double clikcs
+      1. The instant a button is clicked, it should be disabled or hidden to prevent double clicks
+  1. Errors/Warnings/Success Feedback
+    1. All actions should give both success or error feedback
+      1. Sometimes this feedback is that they see their desired change take place (e.g. like a box is hidden)
+      1. If there is no visual feedback (like on save) then they should be shown a success message
+    1. All feedback should appear close to where the user took the action
+      1. Avoid alerts that show at the top of the page when a button was pressed at the bottom
+      1. Make sure a user can't miss the feedback
 
 #Node.js
 
