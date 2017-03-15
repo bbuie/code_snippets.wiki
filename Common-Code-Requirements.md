@@ -12,6 +12,7 @@
 #General
 
 1. Don't confuse
+
  1. Always think through what future developers will think when seeing your code
  1. Simple code always wins. If it is too confusing, you may have to simplify. 
 
