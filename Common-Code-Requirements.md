@@ -85,12 +85,12 @@
 # Angular
 1. Code organization
     1. Contollers/Directives need to have a setup/init function where all controller variables and any functions that are run immediately are declared. 
-    ```
-    function setup(){
-      vm.someArray = [];
-      getSomeData();
-    }
-    ```
+        ```
+        function setup(){
+          vm.someArray = [];
+          getSomeData();
+        }
+        ```
 1. Create/Update Sub Data
     1. Sub data is data that may be stored in a different table or collection but that can be updated on the save of a parent. 
     1. Sub data that is changed should be loaded via an id and saved on parent update
