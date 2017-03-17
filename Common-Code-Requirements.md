@@ -21,8 +21,11 @@
        1. This isn't always possible, but to the extent we can, we do
    1. Variables/properties/function argument names should represent what they are
        1. Recommend `var permissionsCommaSeparated = 'string'` not `var p = 'string`
-   1. Boolean variables/proerties/function argument should be named as questions
+   1. Boolean variables/proerties/function argument should be named as questions or as statements
        1. Recommend `var isLoadingSomething = true` not `var spinner = true`
+       1. Recommend `var codeHasBeenApplied = true` not `var applied = true`
+       1. Try to make if statements readable
+           - Recommend `if(codeHasBeenApplied){` vs `if(s.applied){`
    1. Function names should describe what they do.
        1. Recommend `function getSomethingSpecific(){}` not `function s(){}`
        1. Avoid anonymous functions whenever possible. 
