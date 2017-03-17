@@ -24,7 +24,7 @@
    1. Boolean variables/proerties/function argument should be named as questions or as statements
        1. Recommend `var isLoadingSomething = true` not `var spinner = true`
        1. Recommend `var codeHasBeenApplied = true` not `var applied = true`
-       1. Try to make if statements readable
+       1. The goal is to make logical statements more readable
            - Recommend `if(codeHasBeenApplied){` vs `if(s.applied){`
    1. Function names should describe what they do.
        1. Recommend `function getSomethingSpecific(){}` not `function s(){}`
