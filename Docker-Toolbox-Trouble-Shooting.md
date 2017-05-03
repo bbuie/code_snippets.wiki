@@ -55,6 +55,19 @@ You can attempt to regenerate them using 'docker-machine regenerate-certs [name]
         1. See instructions to delete volume for node_modules, just change the [volume name]
     1. Run `docker-compose up --build`
 
+#### If you run out of space on the device
+
+You'll sometimes see errors like "No space left on device"
+
+1. Clean up all dangling images, containers, and volumes 
+
+- `docker rmi $(docker images -a --filter=dangling=true -q)`
+    - Clean up all dangling (unused) docker images
+- `docker rm $(docker ps --filter=status=exited --filter=status=created -q)`
+    - Clean up all exited containers
+- `docker volume rm $(docker volume ls -q -f dangling=true)`
+    - Clean up all dangling (unused) volumes
+
 #### To see what is inside a running container
 - run `docker exec -it [container_name] bash` (e.g.  `docker exec -it container_name bash`)
 
