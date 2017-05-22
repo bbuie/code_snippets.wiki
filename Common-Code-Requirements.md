@@ -123,6 +123,13 @@
 
 # PHP
 
+# SCSS
+
+1. Media Queries
+    1. Keep queries small
+        1. Queries should be located very close to the styles they're overriding. 
+        1. Rather than have a long query with multiple classes and sub classes, have a short query within each class that overrides the related styles.
+ 
 # API Design
 1. Routes should be readable
     1. Don't put the method name in the url
