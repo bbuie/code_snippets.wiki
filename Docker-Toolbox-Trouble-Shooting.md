@@ -11,6 +11,12 @@
 
 ### Trouble Shooting
 
+#### General maintenance and upkeep
+
+Many problems using docker result from not properly shutting down your containers (`docker-compose down`) after you're done using them, as well as shutting down your docker machine before you shutdown your computer (e.g. `docker-machine stop`). 
+
+In addition, I highly recommend cleaning up dangling and old images/containers/volumes from time to time. The commands to do this are below.
+
 #### Unexplained errors
 - If you've tried everything below and you just can't get it to work, the problem is sometimes that your VM is running out of memory
 - Increase your memory with these commands
@@ -18,7 +24,8 @@
     1. add a new, larger machine than the default one `docker-machine create --virtualbox-memory "4096" --virtualbox-disk-size "20000" --virtualbox-cpu-count "2" --driver virtualbox default`
         - Note: these steps haven't been tested and these sizes haven't either
     1. the numbers you use in the previous step may need to be altered based on the resources available on your machine, but I recommend giving the VM as many resources as you can spare. That said, I don't know the negative concequenses of giving the VM too much.
-- Note: This should only be needed in very difficult issues. Ff you find yourself following these steps often, then you ought to look into other ways to solve your problem.
+- Important: deleting your docker machine may cause you to lose data stored in named volumes. It may also cause your images to re-build
+- Note: This should only be needed in very difficult issues. If you find yourself following these steps often, then you ought to look into other ways to solve your problem.
 
 #### If you see `SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed`
 
