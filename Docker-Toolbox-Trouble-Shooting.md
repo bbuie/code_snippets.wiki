@@ -1,6 +1,7 @@
 ###Best practices
-- Run `docker-compose down` when you're done working on a project.
-- Always stop containers if you can before your computer goes to sleep (e.g. hit `CTRL C` on terminal running container)
+- Run `docker-compose down` when you're done working on a project. (note: some projects may refresh the database on docker-compose down)
+- Run `docker-machine stop` before shutting down your computer
+- Try stop containers if you can before your computer goes to sleep (e.g. hit `CTRL C` on terminal running container)
 
 ###Things you'll need
 - These instructions are for Docker Toolbox, not Docker. 
