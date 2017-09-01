@@ -11,6 +11,13 @@
 
 ### Trouble Shooting
 
+#### Unexplained errors
+- If you've tried everything below and you just can't get it to work, the problem is sometimes that your VM is running out of memory
+- Increase your memory with these commands
+    1. remove your default machine `docker-machine rm -f default`
+    1. add a new, larger machine than the default one `docker-machine create --virtualbox-memory "4096" --virtualbox-disk-size "20000" --virtualbox-cpu-count "2" --driver virtualbox default`
+        - Note: these steps haven't been tested and these sizes haven't either
+
 #### If you see `SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed`
 
 1. Run `docker-machine restart`
