@@ -17,6 +17,7 @@
     1. remove your default machine `docker-machine rm -f default`
     1. add a new, larger machine than the default one `docker-machine create --virtualbox-memory "4096" --virtualbox-disk-size "20000" --virtualbox-cpu-count "2" --driver virtualbox default`
         - Note: these steps haven't been tested and these sizes haven't either
+- Note: This should only be needed in very difficult issues. Ff you find yourself following these steps often, then you ought to look into other ways to solve your problem.
 
 #### If you see `SSL error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed`
 
