@@ -33,19 +33,21 @@
        1. Recommend `var someObject = someArray[someOtherArray[index]]; someObject.push;` not `someArray[someOtherArray[index]].push()`
 
 1. Don't leave commented code
+   - In otherwords, leave unused code in a codebase because you're worried about losing some previous logic
    - The only reason to leave commented code is if you're only commenting it temporarily
    - If you do leave commented code, leave a comment why and the issue number related to the change
 
 1. Comments in code
    - If you leave a to do comment or other explanation comment in your code, please also leave an issue number
+   - Although there are sometimes where you'd want to leave some documentation as a comment, this should be rare. Comments often become outdated and confusing to future developers. Instead, if you're tempted to leave a comment, you should first think of ways you could document that logic within the property/method/function/variable names. 
+   - There are some rare cases when short comments are needed, but these should be the exception
 
 1. Code should be readable
     1. First comes first
-        1. All exports or anything returned by a function should be visible within the first 2 lines of a file
+        1. All exports or anything returned by a function should be visible within the first several lines of a file/function
         1. If something is run immediately when a file is loaded, it needs to be close to the top
         1. All variable declarations should be declared as close to where they are used first as possible
-            1. The one caveat to this is if a variable is only used in one place in the file, then it is ok to declare it as close to where it is used as possible. 
-        1. All global variables or exported variables should be visible within the first 20 lines of a file.
+            1. Note, this is a departure from some common code practices where people like to list all the variables at the top of a function. To us, context and readability is more important.
     1. Functions should be defined after they are called
         1. The first functions in a file should be the ones that call other functions
         1. In other words, if you read a whole file from top to bottom, you should never wonder, "what function is dependent on this function?" because if you read that a function is called on line 10, you'll always know that the function definition is declared on line > 10.
@@ -53,12 +55,14 @@
         1. Anything that has a an opening and closing (html tags, functions, etc.) should have all contents indented
     1. Indentation method should match throughout entire file
         1. It doesn't matter if the file uses 2 spaces, 4 spaces, or tabs for indentation. The important thing is that it matches. 
+        1. Whenever possible, use 4 spaces as the default and avoid tabs. 
         1. Most indentation issues happen because of text editor settings
         1. If using sublime text editor you may want to make sure the default setting `"translate_tabs_to_spaces": false,` isn't overriden.
   1. Long lines should be broken up by line breaks
       1. The longer a line gets the harder it is to read quickly and understand
       1. Lines with a lot of logic are more likely to cause merge conflicts
       1. Object keys should each have their own line
+      1. Look for opportunities to add line breaks, particularly in html
 1. Avoid merge conflicts
     1. Touch as few lines of code in a file as possible
         1. The more lines you touch, the more likely another developer has touched the same line. 
@@ -83,6 +87,11 @@
 1. Avoid pyramid code
     1. Don't use anonymous functions in callbacks
         1. Recommend `Something.find(...).exec(findSomethingCallback)` not `Something.find(...).exec(function(){})`)
+    1. Use promises in favor of callbacks
+1. Avoid switch
+    1. Most problems that tempt you to use a switch can be more robustly handled by an object and an if statement
+    1. There are some exceptions, but always try to make the code as readable as possible
+    1. If a switch does seem like the best tool for your problem, then encapsulate the inside of a case with a function.
 
 
 # Angular
