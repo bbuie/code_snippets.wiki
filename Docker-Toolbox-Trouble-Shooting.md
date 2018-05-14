@@ -90,3 +90,24 @@ You'll sometimes see errors like "No space left on device"
 
 #### To see what is inside a built docker image
 - run `docker run -t -i [image_name] bash` (e.g.  `docker run -t -i image_name bash`)
+
+### Helpful Commands
+
+The following can be added to your .bash_profile file or just used as a reference. 
+
+```
+alias dockerCleanImages='docker rmi $(docker images -a --filter=dangling=true -q)'
+alias dockerCleanPs='docker rm $(docker ps --filter=status=exited --filter=status=created -q)'
+alias dockerCleanVolumes='docker volume rm $(docker volume ls -q -f dangling=true)'
+alias dockerCleanAll='dockerCleanPs; dockerCleanImages; dockerCleanVolumes'
+alias dockerCleanExited='docker rm -v $(docker ps -a -q -f status=exited)'
+dockerConnectPs(){
+	docker exec -it $1 bash
+}
+dockerConnectImage(){
+	docker run --rm -it $1
+}
+alias dockerUp="docker-compose down; docker-compose up --build"
+alias dockerDown="docker-compose down;"
+alias dockerStop="docker-compose down; docker-machine stop"
+```
