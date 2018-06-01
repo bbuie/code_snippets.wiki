@@ -1,5 +1,5 @@
 ###Best practices
-- Run `docker-compose down` when you're done working on a project. (note: some projects may refresh the database on docker-compose down)
+- Run `docker-compose down -v` when you're done working on a project. (note: some projects may refresh the database on docker-compose down -v)
 - Run `docker-machine stop` before shutting down your computer
 - Try stop containers if you can before your computer goes to sleep (e.g. hit `CTRL C` on terminal running container)
 
@@ -14,7 +14,7 @@
 
 #### General maintenance and upkeep
 
-Many problems using docker result from not properly shutting down your containers (`docker-compose down`) after you're done using them, as well as shutting down your docker machine before you shutdown your computer (e.g. `docker-machine stop`). 
+Many problems using docker result from not properly shutting down your containers (`docker-compose down -v;`) after you're done using them, as well as shutting down your docker machine before you shutdown your computer (e.g. `docker-machine stop`). 
 
 In addition, I highly recommend cleaning up dangling and old images/containers/volumes from time to time. The commands to do this are below.
 
@@ -49,10 +49,10 @@ You can attempt to regenerate them using 'docker-machine regenerate-certs [name]
 
 #### If you see `Cannot start service [your_service]: driver failed programming external connectivity on endpoint [container_name]` or `Bind for 0.0.0.0:8000 failed`
 
-1. Make sure you run `docker-compose down` on all other containers that could still be open
+1. Make sure you run `docker-compose down -v;` on all other containers that could still be open
 
 #### To update your `node_modules` and/or `bower_components` folder in docker
-1. Run `docker-compose up --build`
+1. Run `docker-compose down -v; docker-compose up --build`
     - This will only work if the bower.json or package.json has changed. Docker will see the change and update the packages
     - Note: sometimes this doesn't work, so you may have to move on to later steps
 1. First try to start the container_name container 
@@ -107,7 +107,7 @@ dockerConnectPs(){
 dockerConnectImage(){
 	docker run --rm -it $1
 }
-alias dockerUp="docker-compose down; docker-compose up --build"
-alias dockerDown="docker-compose down;"
-alias dockerStop="docker-compose down; docker-machine stop"
+alias dockerUp="docker-compose down -v; docker-compose up --build"
+alias dockerDown="docker-compose down -v;"
+alias dockerStop="docker-compose down -v; docker-machine stop"
 ```
