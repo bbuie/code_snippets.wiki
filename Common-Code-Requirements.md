@@ -1,3 +1,5 @@
+This file is a work in progress and we welcome additions/edits. The goal here is to include best practices that make code more readable and user friendly. This is by no means an extensive list, but it does include a lot of helpful tips. 
+
 # Table of contents
 
 1. [General](#general)
