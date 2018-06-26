@@ -9,6 +9,7 @@ This file is a work in progress and we welcome additions/edits. The goal here is
 1. [User Experience](#user-experience)
 1. [Node.js](#nodejs)
 1. [PHP](#php)
+1. [Laravel](#laravel)
 1. [API Design](#api-design)
 
 # General
@@ -133,6 +134,24 @@ This file is a work in progress and we welcome additions/edits. The goal here is
 # Node.js
 
 # PHP
+
+# Laravel
+
+1. Model/View/Controller Structure
+    1. Controllers
+        1. Controllers should primarily handle requests and build responses. 
+        1. The logic in controllers should mainly be related to requests and responses.
+        1. Skinny controllers are preferred.
+        1. Payloads are typically sent to the model mergeOrCreate function to create an instance or update an existing instance. 
+        1. If a request needs data from a third party api or resource, the controller should use a service to interact with the resource. 
+    1. Models
+        1. Any logic related to pulling data from the database or updating data should be found here
+        1. On smaller projects, we also include business logic here. On larger projects, we break the business logic out into different classes
+    1. Views
+        1. Views on most of our projects are handled by a JavaScript framework and should not be built in Laravel. 
+    1. Service
+        1. A service is basically a class that we can use to separate third party logic or other self contained logic from the models or controllers
+        1. The most common use case for a service is interacting with a third party api. We'd use the service to document the structure and functions necessary to get the data we want. 
 
 # SCSS
 
