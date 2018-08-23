@@ -51,6 +51,10 @@ You can attempt to regenerate them using 'docker-machine regenerate-certs [name]
 
 1. Make sure you run `docker-compose down -v;` on all other containers that could still be open
 
+#### If you see `IOError: [Errno 13] Permission denied:`
+
+The cause of this for me was that a file I had downloaded didn't have the right permissions set for some reason. I had to delete the file in question and re-download it. You could probably change the owner of the file as well. 
+
 #### To update your `node_modules` and/or `bower_components` folder in docker
 1. Run `docker-compose down -v; docker-compose up --build`
     - This will only work if the bower.json or package.json has changed. Docker will see the change and update the packages
